@@ -14,8 +14,3 @@ An installed MyBot updates itself to OttoBot: its profiles, settings and activat
 
 OttoBot needs an activation key. On the first start, the activation window shows the ID of your PC: click **Copy**,
 send it to get your key, then paste the key and click **Activate**. A key works on that PC only.
-
-## License
-
-OttoBot is based on MyBot (MyBotRun) and distributed under the terms of the GNU General Public License v3. The source
-code of a version is provided to anyone who received it, on request to augustinktzz.
